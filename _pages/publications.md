@@ -5,7 +5,7 @@ permalink: /publications/
 author_profile: true
 ---
 
-Also on [Google Scholar](https://scholar.google.com/citations?user=ib6pbCMAAAAJ&hl=it) and [ORCID](https://orcid.org/0009-0005-7062-3523).
+Also on [Google Scholar](https://scholar.google.com/citations?user=ib6pbCMAAAAJ&hl=en) and [ORCID](https://orcid.org/0009-0005-7062-3523).
 
 ## Journal Articles
 

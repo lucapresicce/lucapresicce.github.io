@@ -23,7 +23,7 @@ News
 
 Current Position
 ======
-* **Postdoctoral Fellow**, *Department of Biostatistics, Johns Hopkins Bloomberg School of Public Health* (2026 - Present)<br />
+* **Postdoctoral Fellow**, *Department of Biostatistics, Johns Hopkins Bloomberg School of Public Health* (Sep 2026 - Present)<br />
   *Research topics:* Bayesian Forensics, Genetic Data, Computational Statistics <br />
 
 Education
