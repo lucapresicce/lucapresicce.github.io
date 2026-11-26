@@ -11,21 +11,15 @@ Beyond the Evidence
 ======
 I am a Postdoctoral Fellow in the [**Department of Biostatistics**](https://publichealth.jhu.edu/departments/biostatistics) at the **Johns Hopkins Bloomberg School of Public Health (JHU)**, working with **Prof. Aki Nishimura** and **Prof. Michael Rosenblum**.
 
-My current research focuses on **Bayesian forensic statistics**, in particular the statistical interpretation of forensic DNA evidence through probabilistic genotyping models for DNA mixtures and likelihood ratios, and on **scalable Bayesian computation**, including dynamical Monte Carlo methods for discrete-continuous mixtures and structured Bayesian variable selection, with applications to genetic data.
+My research focuses on **Bayesian forensic statistics**, in particular the interpretation of forensic DNA evidence, and on **scalable Bayesian computation**, from dynamical Monte Carlo methods for Bayesian variable selection to transfer learning for large spatiotemporal data.
 
-I obtained my Ph.D. in Statistics from the **University of Milano-Bicocca** in 2026, and I was a Visiting Graduate Researcher at the **University of California, Los Angeles (UCLA)** under the guidance of **Prof. Sudipto Banerjee**, with whom I continue to collaborate on scalable methods for large geospatial and spatiotemporal data.
+I obtained my Ph.D. in Statistics from the **University of Milano-Bicocca** in 2026, and I was a Visiting Graduate Researcher at the **University of California, Los Angeles (UCLA)** with **Prof. Sudipto Banerjee**, with whom I continue to collaborate.
 
-More broadly, my interests include **Bayesian Statistics**, **Spatial and Spatiotemporal Statistics**, **Bayesian Transfer Learning**, **Scalable Bayesian Computation**, and **Statistical Software**: I develop and maintain the R packages [**spBPS**](https://cran.r-project.org/web/packages/spBPS/index.html) and [**spFFBS**](https://cran.r-project.org/web/packages/spFFBS/index.html) on CRAN.
-
-For more details, [**download my CV**](https://lucapresicce.github.io/files/Research_Curriculum.pdf) or get in touch by email.
+My open-source software is on the [**Software**](/portfolio/) page. For more details, [**download my CV**](https://lucapresicce.github.io/files/Research_Curriculum.pdf) or get in touch by email.
 
 News
 ======
-* **May 2027** | Invited talk at **Bayes Comp 2027**, Texas, USA *(upcoming)*.
-* **Jul 2026** | Invited talk and travel award at the **ISBA World Meeting 2026**, Nagoya, Japan.
-* **2026** | *Bayesian Transfer Learning for Artificially Intelligent Geospatial Systems: A Predictive Stacking Approach* published in the [**Journal of Machine Learning Research**](https://jmlr.org/papers/v27/26-0307.html).
-* **2026** | Joined the **Department of Biostatistics at JHU** as a Postdoctoral Fellow.
-* **2026** | Ph.D. in Statistics from the **University of Milano-Bicocca**.
+{% include news.html %}
 
 Current Position
 ======

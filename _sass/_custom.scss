@@ -1,0 +1,151 @@
+/* ==========================================================================
+   Custom styles: section headings, news, publications, talks, software
+   ========================================================================== */
+
+$accent         : #002d72;                 // JHU Heritage Blue
+$accent-soft    : #e8eef8;                 // light tint for badges
+$accent-mid     : #1f5aa6;                 // links
+$muted          : #6b7280;                 // secondary text
+$rule           : #e5e7eb;                 // thin separators
+
+/* links */
+.page__content a,
+.archive a {
+  color: $accent-mid;
+  text-decoration: none;
+  &:hover { color: $accent; text-decoration: underline; }
+}
+
+/* section headings (homepage "=====" titles and archive h2) */
+.page__content h1,
+.archive h2 {
+  margin: 2em 0 0.8em;
+  padding-bottom: 0.3em;
+  font-size: $type-size-4;
+  font-weight: 700;
+  color: $accent;
+  border-bottom: 2px solid $accent-soft;
+}
+.page__content > h1:first-child { margin-top: 0.5em; }
+
+.archive .page__title { color: $accent; }
+
+/* small badges */
+.tag {
+  display: inline-block;
+  margin-left: 0.3em;
+  padding: 0.1em 0.55em;
+  font-size: 0.68em;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  line-height: 1.6;
+  color: $accent;
+  background: $accent-soft;
+  border-radius: 999px;
+  vertical-align: 0.15em;
+  white-space: nowrap;
+}
+.tag--upcoming { color: #8a4b00; background: #fdf0dc; }
+
+/* outlined link buttons */
+.pill-links { margin-top: 0.4em; }
+.pill-links .pill,
+.page__content .pill-links .pill,
+.archive .pill-links .pill {
+  display: inline-block;
+  margin: 0 0.4em 0.3em 0;
+  padding: 0.1em 0.7em;
+  font-size: 0.72em;
+  font-weight: 600;
+  color: $accent;
+  border: 1px solid mix(#fff, $accent, 55%);
+  border-radius: 4px;
+  text-decoration: none;
+  transition: background 0.15s, color 0.15s;
+  &:hover { color: #fff; background: $accent; text-decoration: none; }
+}
+
+/* ----- News ----- */
+.news-list {
+  margin: 0 0 1em;
+  padding: 0;
+  list-style: none;
+}
+.news-item {
+  display: flex;
+  align-items: baseline;
+  gap: 1em;
+  margin: 0;
+  padding: 0.6em 0;
+  border-bottom: 1px solid $rule;
+  font-size: 0.92em;
+  &:last-child { border-bottom: 0; }
+}
+.news-date {
+  flex: 0 0 5.2em;
+  padding: 0.15em 0;
+  font-size: 0.8em;
+  font-weight: 700;
+  text-align: center;
+  color: $accent;
+  background: $accent-soft;
+  border-radius: 4px;
+}
+.news-text { flex: 1; }
+
+/* ----- Publications ----- */
+.pub-list {
+  margin: 0 0 1.5em;
+  padding: 0;
+  list-style: none;
+}
+.pub {
+  margin: 0;
+  padding: 0.85em 0 0.85em 1em;
+  border-left: 3px solid $accent-soft;
+  & + .pub { margin-top: 0.5em; }
+  &:hover { border-left-color: $accent; }
+}
+.pub__title   { font-weight: 600; line-height: 1.4; color: #1f2937; }
+.pub__authors { margin-top: 0.2em; font-size: 0.88em; color: $muted; strong { color: #1f2937; } }
+.pub__venue   { font-size: 0.88em; color: $muted; }
+
+/* ----- Talks / teaching ----- */
+.item-list {
+  margin: 0 0 1.5em;
+  padding: 0;
+  list-style: none;
+}
+.item {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.3em 1em;
+  margin: 0;
+  padding: 0.6em 0;
+  border-bottom: 1px solid $rule;
+  &:last-child { border-bottom: 0; }
+  .pill-links { margin-top: 0; }
+  .pill-links .pill { margin-bottom: 0; }
+}
+.item__main  { flex: 1 1 20em; }
+.item__title { font-weight: 600; color: #1f2937; }
+.item__role  { font-size: 0.85em; color: $muted; }
+.item__meta  { display: block; font-size: 0.85em; color: $muted; }
+
+/* ----- Software cards ----- */
+.sw-card {
+  display: flex;
+  align-items: center;
+  gap: 1.5em;
+  margin: 1.5em 0;
+  padding: 1.3em 1.5em;
+  border: 1px solid $rule;
+  border-radius: 8px;
+  img { flex: 0 0 auto; width: 130px; height: auto; }
+  h2 { margin: 0 0 0.2em; font-size: $type-size-4; color: $accent; border: 0; padding: 0; }
+  .sw-card__subtitle { margin: 0 0 0.6em; font-weight: 600; color: #1f2937; }
+  p { margin: 0 0 0.6em; font-size: 0.9em; }
+  @media (max-width: 600px) { flex-direction: column; align-items: flex-start; }
+}

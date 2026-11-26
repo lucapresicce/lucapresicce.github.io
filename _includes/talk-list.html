@@ -1,0 +1,14 @@
+{%- assign talks = site.data.talks[include.group] -%}
+<ul class="item-list">
+{%- for t in talks %}
+  <li class="item">
+    <div class="item__main">
+      <span class="item__title">{{ t.event }}</span>{% if t.upcoming %} <span class="tag tag--upcoming">Upcoming</span>{% endif %}
+      <span class="item__meta">{{ t.place }} &middot; {{ t.date }}</span>
+    </div>
+    {%- if t.links %}
+    <div class="pill-links">{% for l in t.links %}<a class="pill" href="{{ l.url }}">{{ l.label }}</a>{% endfor %}</div>
+    {%- endif %}
+  </li>
+{%- endfor %}
+</ul>

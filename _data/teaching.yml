@@ -1,0 +1,24 @@
+# Teaching by group, newest first.
+assistant:
+  - course: "Statistics I"
+    role: "Tutor & lecture activities"
+    program: "B.Sc. in Economics & Management, Università Cattolica del Sacro Cuore, Milan"
+    date: "September 2025 – Present"
+  - course: "Statistical Learning"
+    role: "Tutor & lecture activities"
+    program: "M.Sc. in Data Analytics for Business, Università Cattolica del Sacro Cuore, Milan"
+    date: "January 2025 – October 2025"
+  - course: "Statistics II"
+    role: "Tutor & lecture activities"
+    program: "B.Sc. in Statistical & Economics Sciences, University of Milano-Bicocca"
+    date: "November 2021 – November 2023"
+
+lecturer:
+  - course: "PNRR – STEM Orientation Program"
+    role: "Lectures & laboratory"
+    program: "High schools, University of Milano-Bicocca"
+    date: "January 2023 – June 2025"
+  - course: "PLS – Scientific Degree Plan"
+    role: "Lectures & laboratory"
+    program: "High schools, University of Milano-Bicocca"
+    date: "January 2022 – August 2025"

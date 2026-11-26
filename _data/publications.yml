@@ -1,0 +1,68 @@
+# Publications by group. "Presicce L." is highlighted automatically.
+# links: any number of {label, url}; status: optional badge text.
+journal:
+  - authors: "Presicce L., Banerjee S."
+    title: "Bayesian Transfer Learning for Artificially Intelligent Geospatial Systems: A Predictive Stacking Approach"
+    venue: "Journal of Machine Learning Research"
+    details: "27(196), 1–60, 2026"
+    links:
+      - { label: "Paper", url: "https://jmlr.org/papers/v27/26-0307.html" }
+      - { label: "arXiv", url: "https://arxiv.org/abs/2410.09504" }
+      - { label: "R package", url: "https://cran.r-project.org/web/packages/spBPS/index.html" }
+  - authors: "Gilardi A., Borgoni R., Presicce L., Mateu J."
+    title: "Measurement Error Models for Spatial Network Lattice Data: Analysis of Car Crashes in Leeds"
+    venue: "Journal of the Royal Statistical Society Series A: Statistics in Society"
+    details: "186, 313–334, 2023"
+    links:
+      - { label: "Paper", url: "https://doi.org/10.1093/jrsssa/qnad057" }
+      - { label: "arXiv", url: "https://arxiv.org/abs/2201.02394" }
+
+preprints:
+  - authors: "Presicce L., Banerjee S."
+    title: "Dynamic Bayesian Predictive Stacking via Markovian Spatiotemporal Propagation"
+    status: "Under review"
+    links:
+      - { label: "arXiv", url: "https://arxiv.org/abs/2602.08544" }
+      - { label: "Code", url: "https://github.com/lucapresicce/markovian-spatiotemporal-propagation" }
+      - { label: "R package", url: "https://cran.r-project.org/web/packages/spFFBS/index.html" }
+  - authors: "Chin A., Presicce L., Nishimura A."
+    title: "Smoothing Out Sticking Points: Sampling from Discrete-Continuous Mixtures with Dynamical Monte Carlo by Mapping Discrete Mass into a Latent Universe"
+    status: "Under review"
+  - authors: "Presicce L., Chin A., Nishimura A."
+    title: "Sticky Dynamical Monte Carlo for Structured Bayesian Variable Selection: with Application to Exploration of Gene-by-Environment Interactions"
+    status: "In preparation"
+  - authors: "Tedesco L., Presicce L."
+    title: "Learning the Geometry of Nearest Neighbor Gaussian Processes"
+    status: "In preparation"
+
+proceedings:
+  - authors: "Presicce L., Banerjee S."
+    title: "Variational Propagation for Exact Spatiotemporal Dynamic Modeling"
+    venue: "SIS 2025 Book of Short Papers"
+    details: "61–67, 2025"
+    links:
+      - { label: "Book", url: "https://link.springer.com/book/10.1007/978-3-031-96736-8" }
+  - authors: "Presicce L."
+    title: "Enhancing Bayesian Distributed Learning with Spatially Adjusted Predictive Distributions"
+    venue: "SIS 2025 Book of Short Papers"
+    details: "220–226, 2025"
+    links:
+      - { label: "Book", url: "https://link.springer.com/book/10.1007/978-3-031-96033-8" }
+  - authors: "Presicce L., Banerjee S."
+    title: "Bayesian Meta-Learning Approach for Feasible Large Spatial Analysis"
+    venue: "SIS 2024 Book of Short Papers"
+    details: "442–448, 2024"
+    links:
+      - { label: "Book", url: "https://link.springer.com/book/10.1007/978-3-031-64447-4" }
+  - authors: "Presicce L., Rigon T., Aliverti E."
+    title: "Bias-Reduction Methods for Poisson Regression Models"
+    venue: "SIS 2023 Book of Short Papers"
+    details: "908–912, 2023"
+    links:
+      - { label: "Book", url: "https://it.pearson.com/content/dam/region-core/italy/pearson-italy/pdf/Docenti/Universit%C3%A0/bozza-book-compresso.pdf" }
+  - authors: "Gilardi A., Borgoni R., Presicce L., Mateu J."
+    title: "Measurement Error Models for Spatial Network Lattice Data: Car Crashes in Leeds"
+    venue: "CLADAG 2021 Book of Abstracts and Short Papers"
+    details: "348–351, 2021"
+    links:
+      - { label: "Book", url: "https://media.fupress.com/files/pdf/24/7254/19407" }

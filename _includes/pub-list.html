@@ -1,0 +1,15 @@
+{%- assign pubs = site.data.publications[include.group] -%}
+<ol class="pub-list">
+{%- for p in pubs %}
+  <li class="pub">
+    <div class="pub__title">{{ p.title }}{% if p.status %} <span class="tag">{{ p.status }}</span>{% endif %}</div>
+    <div class="pub__authors">{{ p.authors | replace: "Presicce L.", "<strong>Presicce L.</strong>" }}</div>
+    {%- if p.venue %}
+    <div class="pub__venue"><em>{{ p.venue }}</em>{% if p.details %}, {{ p.details }}{% endif %}</div>
+    {%- endif %}
+    {%- if p.links %}
+    <div class="pill-links">{% for l in p.links %}<a class="pill" href="{{ l.url }}">{{ l.label }}</a>{% endfor %}</div>
+    {%- endif %}
+  </li>
+{%- endfor %}
+</ol>

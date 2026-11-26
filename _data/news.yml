@@ -1,0 +1,12 @@
+# Homepage news, newest first. Set upcoming: true for future events.
+- date: "May 2027"
+  upcoming: true
+  text: "Invited talk at **Bayes Comp 2027**, Texas, USA."
+- date: "Sep 2026"
+  text: "Joined the **Department of Biostatistics at Johns Hopkins** as a Postdoctoral Fellow."
+- date: "Jul 2026"
+  text: "Invited talk and travel award at the **ISBA World Meeting 2026**, Nagoya, Japan."
+- date: "Jul 2026"
+  text: "[Bayesian Transfer Learning for Artificially Intelligent Geospatial Systems](https://jmlr.org/papers/v27/26-0307.html) accepted in the **Journal of Machine Learning Research**."
+- date: "Feb 2026"
+  text: "Ph.D. in Statistics from the **University of Milano-Bicocca**."

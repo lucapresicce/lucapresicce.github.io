@@ -1,0 +1,11 @@
+{%- assign items = site.data.teaching[include.group] -%}
+<ul class="item-list">
+{%- for t in items %}
+  <li class="item">
+    <div class="item__main">
+      <span class="item__title">{{ t.course }}</span> <span class="item__role">{{ t.role }}</span>
+      <span class="item__meta">{{ t.program }} &middot; {{ t.date }}</span>
+    </div>
+  </li>
+{%- endfor %}
+</ul>

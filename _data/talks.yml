@@ -1,0 +1,68 @@
+# Talks by group, newest first. links: any number of {label, url}.
+seminars:
+  - event: "Johns Hopkins University (JHU)"
+    place: "Online"
+    date: "18 February 2026"
+    links: [ { label: "Slides", url: "/files/Slides_JHU2026.pdf" } ]
+  - event: "Karlsruhe Institute of Technology (KIT)"
+    place: "Karlsruhe, Germany"
+    date: "21 May 2025"
+    links: [ { label: "Slides", url: "/files/Slides_KIT2025.pdf" } ]
+
+invited:
+  - event: "Bayes Comp 2027"
+    place: "Texas, USA"
+    date: "18–20 May 2027"
+    upcoming: true
+  - event: "ISBA World Meeting 2026"
+    place: "Nagoya, Japan"
+    date: "28 June – 3 July 2026"
+  - event: "SIS 2025"
+    place: "Genova, Italy"
+    date: "16–18 June 2025"
+    links: [ { label: "Slides", url: "/files/Slides_SIS2025_1.pdf" } ]
+
+contributed:
+  - event: "SIS 2025"
+    place: "Genova, Italy"
+    date: "16–18 June 2025"
+    links: [ { label: "Slides", url: "/files/Slides_SIS2025_2.pdf" } ]
+  - event: "SIS 2024"
+    place: "Bari, Italy"
+    date: "17–20 June 2024"
+    links: [ { label: "Slides", url: "/files/Slides_SIS2024.pdf" } ]
+  - event: "SIS 2023"
+    place: "Ancona, Italy"
+    date: "21–23 June 2023"
+    links: [ { label: "Slides", url: "/files/Slides_SIS2023.pdf" } ]
+
+posters:
+  - event: "GRASPA 2025"
+    place: "Roma, Italy"
+    date: "15–17 September 2025"
+  - event: "SISBayes 2025"
+    place: "Padova, Italy"
+    date: "4–5 September 2025"
+  - event: "BISP 2025"
+    place: "Milano, Italy"
+    date: "26–28 May 2025"
+  - event: "ISBA World Meeting 2024"
+    place: "Venezia, Italy"
+    date: "1–7 July 2024"
+    links: [ { label: "Poster", url: "/files/Poster_ISBA2024.pdf" } ]
+  - event: "BAYSM 2024"
+    place: "Venezia, Italy"
+    date: "29–30 June 2024"
+    links: [ { label: "Poster", url: "/files/Poster_ISBA2024.pdf" } ]
+  - event: "SIS 2023"
+    place: "Ancona, Italy"
+    date: "21–23 June 2023"
+    links: [ { label: "Poster", url: "/files/Poster_SIS2023.pdf" } ]
+  - event: "Bayes Comp 2023"
+    place: "Levi, Finland"
+    date: "15–17 March 2023"
+    links: [ { label: "Poster", url: "/files/Poster_BAYESCOMP2023.pdf" } ]
+  - event: "ISBA World Meeting 2022"
+    place: "Montréal, Canada"
+    date: "26 June – 1 July 2022"
+    links: [ { label: "Poster", url: "/files/Poster_ISBA2022.pdf" } ]
