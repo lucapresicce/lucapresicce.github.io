@@ -1,6 +1,6 @@
 ---
 layout: archive
-title: "Teaching Exeperience"
+title: "Teaching Experience"
 permalink: /teaching/
 author_profile: true
 ---
@@ -19,7 +19,7 @@ teaching.html
 
 <sub>**Statistics II - Tutor & Lecture activities**, B.Sc. in Statistical & Economics Sciences, University of Milano–Bicocca, Milan, Italy. | *November 2021 - November 2023* 
 
-<sub>**Statistics Learning - Tutor & Lecture activities**, M.Sc. in Data Analytics for Business, University Cattolica del Sacro Cuore, Milan, Italy. | *January 2025 - October 2025* 
+<sub>**Statistical Learning - Tutor & Lecture activities**, M.Sc. in Data Analytics for Business, University Cattolica del Sacro Cuore, Milan, Italy. | *January 2025 - October 2025* 
 
 <sub>**Statistics I - Tutor & Lecture activities**, B.Sc. in Economics & Management, University Cattolica del Sacro Cuore, Milan, Italy. | *September 2025 - Present* 
   
